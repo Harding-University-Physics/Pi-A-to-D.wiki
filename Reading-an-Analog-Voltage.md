@@ -4,7 +4,29 @@ This guide assumes that the user has worked through _The Official Raspberry Pi B
 
 ## Materials and Resources
 
-* Raspberry Pi 400
+* Raspberry Pi 400 (with monitor, mouse, etc.)
 * Solderless Breadboard
-* Adafruit T-Cobbler Plus
-* Waveshare AD/DA Converter
+* Extra Breadboard Cables
+* [Adafruit T-Cobbler Plus](https://www.adafruit.com/product/2028)
+* [Waveshare High Precision AD/DA Converter](https://www.amazon.com/High-Precision-AD-Expansion-Board-Raspberry/dp/B083WN119J/ref=sr_1_9?crid=3G1M3KZ1F3SHZ&keywords=raspberry+pi+dac&qid=1652382222&sprefix=raspberry+pi+dac%2Caps%2C278&sr=8-9)
+* 40 pin ribbon cable
+
+## Procedure
+
+1. If this is the first time working with this particular Pi, ensure the [AD/DA libraries](https://www.waveshare.com/wiki/High-Precision_AD/DA_Board) are installed.
+    * Quick Check: Run `$ gpio -v` in the bash terminal. If the command _does not_ fail, then this step is complete.
+    * If the preceding command fails, follow the instructions on the [AD/DA Wiki](https://www.waveshare.com/wiki/High-Precision_AD/DA_Board).
+1. Plug the T-Cobbler Plus into a set of breadboard terminals.
+    * The breadboard should have a set of red/blue or +/- lines running along the left and right of the board.
+    * There is a hard break between these +/- lines and the adjacent set of five terminals.
+    * Between the two sets of five terminals is another hard break.
+    * The T-Cobbler plus should be oriented long ways with the breadboard such that one side of 20 pins falls to the left of the hard break and the other 20 pins falling to the right of the hard break.
+1. Plug the AD/DA Converter into the 40 pin connector point of the T-Cobbler Plus.
+    * The AD/DA Converter should be oriented such that the AD/DA board _does not_ lie on top of the T-Cobbler Plus.
+    * Be aware that the AD/DA Converter is not well supported with this current setup.
+1. Plug the ribbon cable into the back of the Raspberry Pi using the notch to guide you.
+1. Plug the ribbon cable into the AD/DA converter orienting the notch away from the breadboard???
+1. Setup reference voltages on the breadboard.
+    * Connect a 3V terminal to the left positive line.
+    * Connect a 5V terminal to the right positive line.
+    * Connect a ground terminal to the left and right negative lines.
