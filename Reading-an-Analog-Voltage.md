@@ -30,3 +30,9 @@ This guide assumes that the user has worked through _The Official Raspberry Pi B
     * Connect a 3V terminal to the left positive line.
     * Connect a 5V terminal to the right positive line.
     * Connect a ground terminal to the left and right negative lines.
+
+## References
+
+* [High-Precision AD/DA Board Wiki](https://www.waveshare.com/wiki/High-Precision_AD/DA_Board). Accessed: 9-20-2022.
+* [High-Precision AD/DA Board User's Manual](https://www.waveshare.com/wiki/File:High-Precision-AD-DA-User-Manual.pdf). Accessed: 9-20-2022.
+* [_The Official Raspberry Pi Beginner's Guide_](https://magpi.raspberrypi.com/books/beginners-guide-4th-ed). 4th ed.
